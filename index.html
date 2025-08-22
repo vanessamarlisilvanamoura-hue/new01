@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Roupas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #575757;
+    }
+
+    .banner {
+      width: 100%;
+      height: 300px;
+      background: url('https://via.placeholder.com/1200x300?text=Banner+da+Loja') center/cover no-repeat;
+    }
+
+    .produtos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px;
+      gap: 20px;
+    }
+
+    .produto {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .produto:hover {
+      transform: scale(1.03);
+    }
+
+    .produto img {
+      width: 100%;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .produto h3 {
+      margin: 15px 0 10px;
+    }
+
+    .produto p {
+      margin: 10px;
+    }
+
+    .produto button {
+      margin: 10px;
+      padding: 10px 20px;
+      background-color: #111;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .produto button:hover {
+      background-color: #444;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Loja de Roupas Estilo+</h1>
+    <p>Moda com estilo e conforto</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Masculino</a>
+    <a href="#">Feminino</a>
+    <a href="#">Acessórios</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="banner"></div>
+
+  <section class="produtos">
+    <div class="produto">
+      <img src="https://via.placeholder.com/250x300?text=Camiseta+Branca" alt="Camiseta Branca">
+      <h3>Camiseta Branca</h3>
+      <p>R$ 49,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="https://via.placeholder.com/250x300?text=Vestido+Floral" alt="Vestido Floral">
+      <h3>Vestido Floral</h3>
+      <p>R$ 89,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="https://via.placeholder.com/250x300?text=Jaqueta+Jeans" alt="Jaqueta Jeans">
+      <h3>Jaqueta Jeans</h3>
+      <p>R$ 149,90</p>
+      <button>Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="https://via.placeholder.com/250x300?text=Calça+Moletom" alt="Calça Moletom">
+      <h3>Calça Moletom</h3>
+      <p>R$ 69,90</p>
+      <button>Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Loja Estilo+ | Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
